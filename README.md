@@ -60,7 +60,7 @@ What it shows:
 ## What I Am Learning Next
 
 - Automated model evals for coding agents and product agents.
-- Cost, latency, and quality observability with tools like Langfuse.
+- Quality observability: scoring agent and product output in Langfuse, on top of the cost and latency tracing already running.
 - Model routing by task complexity, using structured plan output and written success criteria instead of keyword rules.
 - Open-weight model workflows alongside frontier hosted models.
 - Product analytics that treat AI behavior as something measurable, not magical.
