@@ -12,7 +12,7 @@ AI products only become useful when they are grounded, observable, and small eno
 
 ### [AdmitDay](https://github.com/neinna/AdmitDay)
 
-AI-powered NYC public high school admissions navigator for families building school lists from 700+ programs across 400+ schools.
+AI-powered NYC public high school admissions navigator for families building school lists from 900+ programs across 420+ schools.
 
 What it shows:
 
@@ -20,9 +20,20 @@ What it shows:
 - Deterministic filters plus RAG, instead of pure chat.
 - Grounded school rationales with strict data boundaries.
 - Evals, smoke tests, data refresh, observability, and rate limiting.
-- A guarded autonomous coding-agent pipeline.
+- Built mostly by [coding-harness](https://github.com/neinna/coding-harness), below.
 
 Live: https://www.admitday.com
+
+### [coding-harness](https://github.com/neinna/coding-harness)
+
+A guarded autonomous coding agent that turns GitHub issues into reviewed pull requests. It wrote about three in four of AdmitDay's merged pull requests.
+
+What it shows:
+
+- Claude Code builds each issue on a branch, and a second, different model reviews every diff before the PR opens.
+- Hard rails instead of trust: the agent never pushes to main, and changes to deploy, CI, the database or secrets always go to a human.
+- Per-run cost, token and latency tracing in Langfuse, which never decides a gate.
+- It builds its own improvements too, with every change held for human review.
 
 ### [Payment Route Discovery](https://github.com/neinna/pmnt-route-discovery)
 
